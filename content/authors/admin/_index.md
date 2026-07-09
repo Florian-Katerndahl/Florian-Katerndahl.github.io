@@ -70,12 +70,19 @@ education:
       url: 'https://dx.doi.org/10.17169/refubium-44968'
 
 work:
+  - position: Intern
+    company_name: Brockmann Consult
+    company_url: 'https://www.brockmann-consult.de/'
+    company_logo: 'https://www.brockmann-consult.de/wp-content/uploads/2025/05/Brockmann_Consult_Logo_Horizontal_1.1.png'
+    date_start: 2026-06-16
+    date_end: ''
+    summary:
   - position: Student Assistant
     company_name: Humbold-Universität zu Berlin
     company_url: 'https://eolab.geographie.hu-berlin.de/'
     company_logo: ''
     date_start: 2025-01-01
-    date_end: ''
+    date_end: 2026-05-31
     summary:
   - position: Student Assistant
     company_name: Freie Universität Berlin
