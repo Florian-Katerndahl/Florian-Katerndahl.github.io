@@ -70,12 +70,19 @@ education:
       url: 'https://dx.doi.org/10.17169/refubium-44968'
 
 work:
+  - position: Student Assistant
+    company_name: Brockmann Consult
+    company_url: 'https://www.brockmann-consult.de/'
+    company_logo: 'https://www.brockmann-consult.de/wp-content/uploads/2025/05/Brockmann_Consult_Logo_Horizontal_1.1.png'
+    date_start: 2026-10-15
+    date_end: ''
+    summary:
   - position: Intern
     company_name: Brockmann Consult
     company_url: 'https://www.brockmann-consult.de/'
     company_logo: 'https://www.brockmann-consult.de/wp-content/uploads/2025/05/Brockmann_Consult_Logo_Horizontal_1.1.png'
     date_start: 2026-06-16
-    date_end: ''
+    date_end: 2026-09-15
     summary:
   - position: Student Assistant
     company_name: Humbold-Universität zu Berlin
